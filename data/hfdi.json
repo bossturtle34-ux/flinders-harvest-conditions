@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-08T23:37:14.305Z",
+ "updated": "2026-12-08T23:54:16.175Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
-   "hfdi": 5.3,
-   "readingTime": "9 Dec 26 ,Wed 9:45AM"
+   "hfdi": 3.8,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "APEX JAMESTOWN": {
-   "hfdi": 2.8,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 3.2,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "APPILA WURST": {
    "hfdi": null,
@@ -19,108 +19,108 @@
    "readingTime": null
   },
   "BLACK ROCK KUERSCHNER": {
-   "hfdi": 1.3,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 1.7,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "BOOLEROO UNFS": {
-   "hfdi": 5.1,
-   "readingTime": "9 Dec 26 ,Wed 9:45AM"
+   "hfdi": 5.2,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "CALTOWIE NTH BOTTRALL": {
    "hfdi": 5.1,
    "readingTime": "9 Dec 26 ,Wed 10:00AM"
   },
   "COOMOOROO ELLERY": {
-   "hfdi": 2.9,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 1.8,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "GEORGETOWN CRAWFORD": {
-   "hfdi": 6,
-   "readingTime": "9 Dec 26 ,Wed 9:45AM"
+   "hfdi": 6.6,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "GEORGETOWN": {
    "hfdi": null,
    "readingTime": null
   },
   "GLADSTONE LIONS": {
-   "hfdi": 7.4,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 6.9,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "LAURA CFS": {
-   "hfdi": 2.4,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 6.9,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "MAMBRAY CREEK MUDGE": {
-   "hfdi": 9.5,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 12.8,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "MANNANARIE CLARK": {
    "hfdi": 2.7,
    "readingTime": "9 Dec 26 ,Wed 10:00AM"
   },
   "MELROSE NOTTLE": {
-   "hfdi": 4.7,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 5.3,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 3.6,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 5,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 4.3,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 3,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "ORROROO CFS (SHELTERED SITE)": {
-   "hfdi": 3,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 2.9,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "ORROROO EAST NICHOLAS": {
    "hfdi": null,
    "readingTime": null
   },
   "PEKINA MOTEN": {
-   "hfdi": 2.2,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 2.5,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "PIRIE SOUTH JOHNS": {
-   "hfdi": 7,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 6.9,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "Pt GERMEIN POLE": {
-   "hfdi": 10.5,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 10.7,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "QUORN KYOOTA": {
-   "hfdi": 7.2,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 7.1,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 1.7,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 4.6,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "TARCOWIE BATERSBY": {
-   "hfdi": 5.3,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 5.7,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "UNFS TRIAL SITE": {
    "hfdi": null,
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 5.7,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 6.4,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "WILMINGTON FOULIS": {
-   "hfdi": 4.5,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 3.7,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "YANIDAH HEASLIP": {
-   "hfdi": 5.2,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 4.7,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   },
   "YONGALA AG": {
-   "hfdi": 2.1,
-   "readingTime": "9 Dec 26 ,Wed 10:00AM"
+   "hfdi": 3.2,
+   "readingTime": "9 Dec 26 ,Wed 10:15AM"
   }
  }
 }

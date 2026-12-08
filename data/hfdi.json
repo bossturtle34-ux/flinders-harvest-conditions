@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-08T12:25:13.527Z",
+ "updated": "2026-12-08T12:42:17.957Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
-   "hfdi": 1.8,
-   "readingTime": "8 Dec 26 ,Tue 10:30PM"
+   "hfdi": 1.6,
+   "readingTime": "8 Dec 26 ,Tue 10:45PM"
   },
   "APEX JAMESTOWN": {
-   "hfdi": 1.8,
-   "readingTime": "8 Dec 26 ,Tue 10:30PM"
+   "hfdi": 1.5,
+   "readingTime": "8 Dec 26 ,Tue 10:45PM"
   },
   "APPILA WURST": {
    "hfdi": null,
@@ -19,60 +19,60 @@
    "readingTime": null
   },
   "BLACK ROCK KUERSCHNER": {
-   "hfdi": 1.9,
-   "readingTime": "8 Dec 26 ,Tue 10:30PM"
+   "hfdi": 2.1,
+   "readingTime": "8 Dec 26 ,Tue 10:45PM"
   },
   "BOOLEROO UNFS": {
-   "hfdi": 3.3,
-   "readingTime": "8 Dec 26 ,Tue 10:30PM"
+   "hfdi": 2,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "CALTOWIE NTH BOTTRALL": {
-   "hfdi": 6.5,
-   "readingTime": "8 Dec 26 ,Tue 10:30PM"
+   "hfdi": 4.8,
+   "readingTime": "8 Dec 26 ,Tue 10:45PM"
   },
   "COOMOOROO ELLERY": {
-   "hfdi": 2.1,
-   "readingTime": "8 Dec 26 ,Tue 10:30PM"
+   "hfdi": 2.8,
+   "readingTime": "8 Dec 26 ,Tue 10:45PM"
   },
   "GEORGETOWN CRAWFORD": {
-   "hfdi": 2.4,
-   "readingTime": "8 Dec 26 ,Tue 10:30PM"
+   "hfdi": 5.9,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "GEORGETOWN": {
    "hfdi": null,
    "readingTime": null
   },
   "GLADSTONE LIONS": {
-   "hfdi": 5.1,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 6.7,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "LAURA CFS": {
-   "hfdi": 0.4,
-   "readingTime": "8 Dec 26 ,Tue 10:30PM"
+   "hfdi": 1.9,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "MAMBRAY CREEK MUDGE": {
    "hfdi": 0.8,
    "readingTime": "8 Dec 26 ,Tue 10:45PM"
   },
   "MANNANARIE CLARK": {
-   "hfdi": 0.9,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 0.3,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "MELROSE NOTTLE": {
    "hfdi": 3.6,
    "readingTime": "8 Dec 26 ,Tue 10:45PM"
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 2.7,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 2.2,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 2.5,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 2.3,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "ORROROO CFS (SHELTERED SITE)": {
-   "hfdi": 1.6,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 5,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "ORROROO EAST NICHOLAS": {
    "hfdi": null,
@@ -87,40 +87,40 @@
    "readingTime": "8 Dec 26 ,Tue 10:45PM"
   },
   "Pt GERMEIN POLE": {
-   "hfdi": 0.4,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 0.5,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "QUORN KYOOTA": {
-   "hfdi": 1.8,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 1.9,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 1.7,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 0.9,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "TARCOWIE BATERSBY": {
-   "hfdi": 5,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 4.1,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "UNFS TRIAL SITE": {
    "hfdi": null,
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 3.4,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 3.5,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "WILMINGTON FOULIS": {
-   "hfdi": 2.1,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 2.3,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "YANIDAH HEASLIP": {
-   "hfdi": 2.1,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 1.3,
+   "readingTime": "8 Dec 26 ,Tue 11:00PM"
   },
   "YONGALA AG": {
-   "hfdi": 1.1,
-   "readingTime": "8 Dec 26 ,Tue 10:45PM"
+   "hfdi": 1.2,
+   "readingTime": "8 Dec 26 ,Tue 11:15PM"
   }
  }
 }

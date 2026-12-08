@@ -1,27 +1,36 @@
 name: Read HFDI
+# GitHub's scheduler often runs late or skips runs, so each run reads three times,
+# 15 minutes apart, and new runs queue behind it. That keeps readings coming steadily.
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: '*/20 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: hfdi
+concurrency:
+  group: hfdi
+  cancel-in-progress: false
 jobs:
   read:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
-      - run: node scrape.js
-      - name: Save readings
-        if: always()
+      - name: Read stations three times, 15 minutes apart
         run: |
           git config user.name "hfdi-robot"
           git config user.email "hfdi-robot@users.noreply.github.com"
-          git add data/hfdi.json
-          git diff --cached --quiet || git commit -m "HFDI readings"
-          git push
+          for i in 1 2 3; do
+            node scrape.js || echo "read $i failed"
+            git add data/hfdi.json
+            if ! git diff --cached --quiet; then
+              git commit -m "HFDI readings"
+              git pull --rebase -X ours origin main || true
+              git push || echo "push failed"
+            fi
+            if [ "$i" -lt 3 ]; then sleep 840; fi
+          done

@@ -1,0 +1,27 @@
+name: Read HFDI
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: hfdi
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node scrape.js
+      - name: Save readings
+        if: always()
+        run: |
+          git config user.name "hfdi-robot"
+          git config user.email "hfdi-robot@users.noreply.github.com"
+          git add data/hfdi.json
+          git diff --cached --quiet || git commit -m "HFDI readings"
+          git push

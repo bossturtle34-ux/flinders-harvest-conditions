@@ -28,7 +28,10 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     await page.waitForURL(/dashboard/, { timeout: 60000 });
     const select = page.locator('select').first();
     await select.waitFor({ timeout: 60000 });
+    await page.waitForFunction(() => { const s = document.querySelector('select'); return s && s.options.length > 3; }, null, { timeout: 60000 });
+    console.log('on', page.url());
     const options = await select.locator('option').evaluateAll(os => os.map(o => ({ v: o.value, t: o.textContent.trim() })).filter(o => o.v && !/select/i.test(o.t)));
+    console.log('dashboards found:', options.length);
     for (const o of options) {
       try {
         await select.selectOption(o.v);

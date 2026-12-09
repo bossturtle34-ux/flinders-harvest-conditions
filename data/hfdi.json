@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-09T02:00:01.735Z",
+ "updated": "2026-12-09T02:17:04.067Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
-   "hfdi": 7.6,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 8.8,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "APEX JAMESTOWN": {
-   "hfdi": 6.3,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 7.8,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "APPILA WURST": {
    "hfdi": null,
@@ -19,108 +19,108 @@
    "readingTime": null
   },
   "BLACK ROCK KUERSCHNER": {
-   "hfdi": 5.4,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 4,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "BOOLEROO UNFS": {
-   "hfdi": 6.4,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 7.2,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "CALTOWIE NTH BOTTRALL": {
-   "hfdi": 9.7,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 9.8,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "COOMOOROO ELLERY": {
-   "hfdi": 9.7,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 8.9,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "GEORGETOWN CRAWFORD": {
-   "hfdi": 10.8,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 5.3,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "GEORGETOWN": {
    "hfdi": null,
    "readingTime": null
   },
   "GLADSTONE LIONS": {
-   "hfdi": 11.6,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 13.5,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "LAURA CFS": {
-   "hfdi": 6,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 6.7,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "MAMBRAY CREEK MUDGE": {
-   "hfdi": 10.3,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 10,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "MANNANARIE CLARK": {
-   "hfdi": 9.7,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 10.5,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "MELROSE NOTTLE": {
-   "hfdi": 11.2,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 10.7,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 5.4,
-   "readingTime": "9 Dec 26 ,Wed 12:30PM"
+   "hfdi": 12.7,
+   "readingTime": "9 Dec 26 ,Wed 12:45PM"
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 15.9,
-   "readingTime": "9 Dec 26 ,Wed 12:30PM"
+   "hfdi": 10.5,
+   "readingTime": "9 Dec 26 ,Wed 12:45PM"
   },
   "ORROROO CFS (SHELTERED SITE)": {
-   "hfdi": 7,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 8.7,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "ORROROO EAST NICHOLAS": {
    "hfdi": null,
    "readingTime": null
   },
   "PEKINA MOTEN": {
-   "hfdi": 7.5,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
-  },
-  "PIRIE SOUTH JOHNS": {
-   "hfdi": 8.8,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
-  },
-  "Pt GERMEIN POLE": {
-   "hfdi": 7.6,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
-  },
-  "QUORN KYOOTA": {
-   "hfdi": 9.6,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
-  },
-  "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 6,
+   "hfdi": 12.6,
    "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
+  "PIRIE SOUTH JOHNS": {
+   "hfdi": 9,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
+  },
+  "Pt GERMEIN POLE": {
+   "hfdi": 8.2,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
+  },
+  "QUORN KYOOTA": {
+   "hfdi": 9.9,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
+  },
+  "SA BELALIE NORTH CRAWFORD": {
+   "hfdi": 10.6,
+   "readingTime": "9 Dec 26 ,Wed 12:45PM"
+  },
   "TARCOWIE BATERSBY": {
-   "hfdi": 12.8,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 10.3,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "UNFS TRIAL SITE": {
    "hfdi": null,
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 9.2,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 9.9,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "WILMINGTON FOULIS": {
-   "hfdi": 11.6,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 12.1,
+   "readingTime": "9 Dec 26 ,Wed 12:45PM"
   },
   "YANIDAH HEASLIP": {
-   "hfdi": 11.8,
-   "readingTime": "9 Dec 26 ,Wed 12:15PM"
+   "hfdi": 11.6,
+   "readingTime": "9 Dec 26 ,Wed 12:30PM"
   },
   "YONGALA AG": {
-   "hfdi": 5.7,
-   "readingTime": "9 Dec 26 ,Wed 12:30PM"
+   "hfdi": 6.7,
+   "readingTime": "9 Dec 26 ,Wed 12:45PM"
   }
  }
 }

@@ -37,7 +37,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
         await select.selectOption(o.v);
         // Wait for the weather card of this dashboard to show its HFDI.
         const name = o.t.replace(/\s+(COMMUNITY|WEATHER|SMP GRAPHS)$/i, '').trim();
-        let hfdi = null, when = null;
+        let hfdi = null, when = null, wx = {};
         await sleep(1500);
         for (let k = 0; k < 20 && hfdi === null; k++) {
           await sleep(1000);
@@ -52,14 +52,44 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
           if (m) hfdi = parseFloat(m[1]);
           const w = part.match(/(\d{1,2} \w{3} \d{2} ,\w{3} \d{1,2}:\d{2}[AP]M)/);
           if (w) when = w[1];
+          const num = re => { const r = part.match(re); return r ? parseFloat(r[1]) : null; };
+          const dir = part.match(/Wind Direction\s*\n?\s*Now\s*([0-9.]+)\s*°\s*([NSEW]{1,3})/);
+          wx = {
+            temp: num(/Temperature[^\n]*\n\s*Now\s*(-?[0-9.]+)/),
+            wind: num(/Wind km\/h\s*\n\s*Avg\s*([0-9.]+)/),
+            gust: num(/Gust\s*([0-9.]+)/),
+            dir: dir ? dir[2] : null,
+            rh: num(/Humidity %\s*\n\s*Now\s*([0-9.]+)/)
+          };
         }
-        out.stations[name] = { hfdi, readingTime: when };
-        console.log(name, hfdi, when);
+        out.stations[name] = { hfdi, readingTime: when, ...wx };
+        console.log(name, hfdi, when, JSON.stringify(wx));
       } catch (e) { console.log('failed', o.t, e.message); }
     }
   } catch (e) {
     out.error = e.message; console.error(e);
   }
+  // Total Fire Ban status and fire danger rating for each district, from the CFS's public data.
+  try {
+    const base = 'https://cfs.geohub.sa.gov.au/server/rest/services/CFS_Custodial_Read/South_Australia_Fire_Danger_Ratings_Read/FeatureServer/4/query';
+    const q = base + '?where=1%3D1&outFields=firebandistrict,tfb,tfb_override,firedangerrating,ratingdate&returnGeometry=false&f=json';
+    const r = await fetch(q); const j = await r.json();
+    const yes = v => ['yes', 'y', '1', 'true'].includes(String(v).trim().toLowerCase());
+    out.fireBans = {};
+    for (const f of (j.features || [])) {
+      const a = f.attributes || {};
+      const n = String(a.firebandistrict || '').trim().toUpperCase();
+      if (!n) continue;
+      out.fireBans[n] = { tfb: yes(a.tfb) || yes(a.tfb_override), rating: a.firedangerrating ?? null, date: a.ratingdate ?? null };
+    }
+    console.log('fire bans:', JSON.stringify(out.fireBans));
+    // Official district outlines, saved once.
+    if (!fs.existsSync('data/districts.json')) {
+      const g = base + "?where=" + encodeURIComponent("upper(firebandistrict) in ('FLINDERS','MID NORTH')") + '&outFields=firebandistrict&returnGeometry=true&outSR=4326&geometryPrecision=4&maxAllowableOffset=0.005&f=geojson';
+      const gr = await fetch(g); const gj = await gr.json();
+      if (gj && gj.features && gj.features.length) { fs.mkdirSync('data', { recursive: true }); fs.writeFileSync('data/districts.json', JSON.stringify(gj)); console.log('saved district outlines'); }
+    }
+  } catch (e) { console.log('fire ban check failed', e.message); out.fireBanError = e.message; }
   await browser.close();
   fs.mkdirSync('data', { recursive: true });
   fs.writeFileSync('data/hfdi.json', JSON.stringify(out, null, 1));

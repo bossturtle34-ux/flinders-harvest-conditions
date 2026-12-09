@@ -26,7 +26,7 @@ jobs:
           git config user.email "hfdi-robot@users.noreply.github.com"
           for i in 1 2 3; do
             node scrape.js || echo "read $i failed"
-            git add data/hfdi.json
+            git add data/
             if ! git diff --cached --quiet; then
               git commit -m "HFDI readings"
               git pull --rebase -X ours origin main || true

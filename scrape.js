@@ -73,28 +73,26 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
   try {
     const svc = 'https://cfs.geohub.sa.gov.au/server/rest/services/CFS_Custodial_Read/South_Australia_Fire_Danger_Ratings_Read/FeatureServer/';
     const yes = v => ['yes', 'y', '1', 'true'].includes(String(v).trim().toLowerCase());
-    const today = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Adelaide', day: '2-digit', month: '2-digit', year: 'numeric' }).format(new Date());
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Adelaide', day: 'numeric', month: 'numeric', year: 'numeric' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+    const today = Number(p.day) + '/' + Number(p.month) + '/' + p.year;   // e.g. 9/12/2026, as the CFS writes it
+    const sameDay = d => { const m = String(d || '').trim().match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})/); return m && (Number(m[1]) + '/' + Number(m[2]) + '/' + m[3]) === today; };
     out.fireBans = {}; out.fireBanDate = null;
-    // The service has a layer per forecast day; use the one whose rating date is today.
-    for (const layer of [0, 4, 1, 2, 3]) {
-      const r = await fetch(svc + layer + '/query?where=1%3D1&outFields=firebandistrict,tfb,tfb_override,firedangerrating,ratingdate&returnGeometry=false&f=json');
-      const j = await r.json();
-      const feats = j.features || [];
-      const dates = feats.map(f => String((f.attributes || {}).ratingdate || '').trim());
-      console.log('layer', layer, 'dates', [...new Set(dates)].join(','));
-      if (!dates.includes(today)) continue;
-      for (const f of feats) {
-        const a = f.attributes || {};
-        const n = String(a.firebandistrict || '').trim().toUpperCase();
-        if (n && String(a.ratingdate).trim() === today) out.fireBans[n] = { tfb: yes(a.tfb) || yes(a.tfb_override), rating: a.firedangerrating ?? null };
+    // Each district row carries several days (tfb0..tfb4 with ratingdate_0..4); use the slot dated today.
+    const flds = ['firebandistrict'].concat([0, 1, 2, 3, 4].flatMap(i => ['tfb' + i, 'ratingdate_' + i, 'firedangerrating_' + i])).join(',');
+    const r = await fetch(svc + '0/query?where=1%3D1&outFields=' + flds + '&returnGeometry=false&f=json');
+    const j = await r.json();
+    for (const f of (j.features || [])) {
+      const a = f.attributes || {};
+      const n = String(a.firebandistrict || '').trim().toUpperCase();
+      for (let i = 0; i <= 4; i++) {
+        if (n && sameDay(a['ratingdate_' + i])) { out.fireBans[n] = { tfb: yes(a['tfb' + i]), rating: a['firedangerrating_' + i] ?? null }; out.fireBanDate = today; break; }
       }
-      out.fireBanDate = today; break;
     }
     if (!out.fireBanDate) console.log('no layer has today (' + today + ')');
     console.log('fire bans:', JSON.stringify(out.fireBans));
     // Official district outlines, saved once.
     if (!fs.existsSync('data/districts.json')) {
-      const g = svc + "0/query?where=" + encodeURIComponent("firebandistrict IN ('FLINDERS','MID NORTH')") + '&outFields=firebandistrict&returnGeometry=true&outSR=4326&geometryPrecision=4&maxAllowableOffset=0.005&f=geojson';
+      const g = svc + "0/query?where=" + encodeURIComponent("firebandistrict IN ('Flinders','Mid North','FLINDERS','MID NORTH')") + '&outFields=firebandistrict&returnGeometry=true&outSR=4326&geometryPrecision=4&maxAllowableOffset=0.005&f=geojson';
       const gr = await fetch(g); const gj = await gr.json();
       console.log('district outline features:', gj && gj.features ? gj.features.length : JSON.stringify(gj).slice(0,200));
       if (gj && gj.features && gj.features.length) { fs.mkdirSync('data', { recursive: true }); fs.writeFileSync('data/districts.json', JSON.stringify(gj)); console.log('saved district outlines'); }

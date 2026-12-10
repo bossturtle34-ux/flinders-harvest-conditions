@@ -257,8 +257,9 @@ async function loadDistricts(){try{const r=await fetch(DIST_URL+'?t='+Date.now()
   drawMap()}catch(e){}}
 function initMap(){
   LM=L.map('lmap',{zoomSnap:0.25,scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:true});LM.attributionControl.setPrefix(false);LM.createPane('zlabels');LM.getPane('zlabels').style.zIndex=450;LM.getPane('zlabels').style.pointerEvents='none';
-  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Imagery &copy; Esri'}).addTo(LM);
-  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,opacity:.9}).addTo(LM);
+  const road=L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:15,subdomains:'abc',attribution:'&copy; OpenStreetMap contributors, SRTM | &copy; OpenTopoMap'}).addTo(LM);
+  const sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Imagery &copy; Esri'});
+  L.control.layers({'Road and ranges map':road,'Satellite':sat},null,{collapsed:false}).addTo(LM);
   const svg=LM.getPanes().overlayPane;
   LM.createPane('bans');LM.getPane('bans').style.zIndex=420;LM.getPane('bans').style.pointerEvents='none';
   loadDistricts();

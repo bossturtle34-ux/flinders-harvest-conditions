@@ -1,0 +1,1 @@
+window.FIREBASE_CONFIG={};window.CAPTAIN_EMAILS=[];

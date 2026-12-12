@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-12T20:44:58.443Z",
+ "updated": "2026-12-12T21:02:02.972Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
-   "hfdi": 1.5,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 23.1,
-   "wind": 2.5,
-   "gust": 4,
-   "dir": "E",
-   "rh": 39.9
+   "hfdi": 2.6,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 27.1,
+   "wind": 4.2,
+   "gust": 7.9,
+   "dir": "NE",
+   "rh": 31.1
   },
   "APEX JAMESTOWN": {
-   "hfdi": 5.2,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 26.9,
-   "wind": 9.3,
-   "gust": 15.4,
+   "hfdi": 4.6,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 27.7,
+   "wind": 7.8,
+   "gust": 13.7,
    "dir": "NE",
-   "rh": 28.2
+   "rh": 27
   },
   "APPILA WURST": {
    "hfdi": null,
@@ -29,232 +29,232 @@
    "readingTime": null
   },
   "BLACK ROCK KUERSCHNER": {
-   "hfdi": 1.9,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 25.4,
-   "wind": 2.9,
-   "gust": 6.7,
+   "hfdi": 3.6,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 26.9,
+   "wind": 6.3,
+   "gust": 8.5,
    "dir": "SW",
-   "rh": 32.6
+   "rh": 30.3
   },
   "BOOLEROO COMMUNITY": {
-   "hfdi": 2.8,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 26.2,
-   "wind": 5.2,
-   "gust": 6,
-   "dir": "NW",
-   "rh": 33.3
-  },
-  "BOOLEROO UNFS": {
-   "hfdi": 2.8,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 26.2,
-   "wind": 5.2,
-   "gust": 6,
-   "dir": "NW",
-   "rh": 33.3
-  },
-  "CALTOWIE NTH BOTTRALL": {
-   "hfdi": 14.3,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 29.1,
-   "wind": 19.6,
-   "gust": 24.3,
-   "dir": "NE",
-   "rh": 25
-  },
-  "COOMOOROO ELLERY": {
-   "hfdi": 6.7,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 25.9,
-   "wind": 13,
-   "gust": 17.4,
-   "dir": "E",
+   "hfdi": 2.7,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 27.2,
+   "wind": 4.4,
+   "gust": 4.8,
+   "dir": "N",
    "rh": 31.5
   },
+  "BOOLEROO UNFS": {
+   "hfdi": 2.7,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 27.2,
+   "wind": 4.4,
+   "gust": 4.8,
+   "dir": "N",
+   "rh": 31.5
+  },
+  "CALTOWIE NTH BOTTRALL": {
+   "hfdi": 10.8,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 29.8,
+   "wind": 15.4,
+   "gust": 24,
+   "dir": "NE",
+   "rh": 24.2
+  },
+  "COOMOOROO ELLERY": {
+   "hfdi": 7.7,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 27.1,
+   "wind": 13.8,
+   "gust": 16.4,
+   "dir": "E",
+   "rh": 29.8
+  },
   "GEORGETOWN CRAWFORD": {
-   "hfdi": 3.4,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 28.1,
-   "wind": 5.1,
-   "gust": 7.9,
+   "hfdi": 5.2,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 26.1,
+   "wind": 9.8,
+   "gust": 10.6,
    "dir": "S",
-   "rh": 26.6
+   "rh": 29.6
   },
   "GEORGETOWN": {
    "hfdi": null,
    "readingTime": null
   },
   "GLADSTONE LIONS": {
-   "hfdi": 4.4,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 24.8,
-   "wind": 9.2,
-   "gust": 11.7,
-   "dir": "NW",
-   "rh": 33.5
+   "hfdi": 1.9,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 25,
+   "wind": 2.9,
+   "gust": 8.7,
+   "dir": "S",
+   "rh": 33.6
   },
   "LAURA CFS": {
-   "hfdi": 2.5,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 21.6,
-   "wind": 6.7,
-   "gust": 9,
+   "hfdi": 2.4,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 21.7,
+   "wind": 6.2,
+   "gust": 6.5,
    "dir": "N",
-   "rh": 43.3
+   "rh": 43.8
   },
   "MAMBRAY CREEK MUDGE": {
-   "hfdi": 1.1,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 21.9,
-   "wind": 4.6,
-   "gust": 5.7,
-   "dir": "NE",
-   "rh": 83.5
+   "hfdi": 0.9,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 21.7,
+   "wind": 3.6,
+   "gust": 5.5,
+   "dir": "N",
+   "rh": 82.5
   },
   "MANNANARIE CLARK": {
-   "hfdi": 1.8,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 22.1,
-   "wind": 4,
-   "gust": 4.2,
+   "hfdi": 1.4,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 24.8,
+   "wind": 1.8,
+   "gust": 1.9,
    "dir": "SE",
-   "rh": 42.7
+   "rh": 37.5
   },
   "MELROSE NOTTLE": {
    "hfdi": 1.3,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 20.5,
-   "wind": 2.8,
-   "gust": 5.1,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 21.5,
+   "wind": 2.6,
+   "gust": 4.7,
    "dir": "S",
-   "rh": 45.7
+   "rh": 43.7
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 3.5,
-   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "hfdi": 4.5,
+   "readingTime": "13 Dec 26 ,Sun 7:30AM",
    "temp": 29.3,
-   "wind": 5.8,
-   "gust": 6.8,
-   "dir": "N",
-   "rh": 30.6
+   "wind": 7.8,
+   "gust": 13.3,
+   "dir": "NE",
+   "rh": 30.4
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 2.8,
-   "readingTime": "13 Dec 26 ,Sun 7:15AM",
-   "temp": 22.5,
-   "wind": 8.2,
-   "gust": 9.2,
+   "hfdi": 4.1,
+   "readingTime": "13 Dec 26 ,Sun 7:30AM",
+   "temp": 24.2,
+   "wind": 10.7,
+   "gust": 12.3,
    "dir": "N",
-   "rh": 43
+   "rh": 39.5
   },
   "ORROROO CFS (SHELTERED SITE)": {
-   "hfdi": 2.1,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 25.3,
+   "hfdi": 2.3,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 27.4,
    "wind": 3.6,
-   "gust": 5.9,
-   "dir": "SW",
-   "rh": 35.4
+   "gust": 6.5,
+   "dir": "W",
+   "rh": 33.4
   },
   "ORROROO EAST NICHOLAS": {
    "hfdi": null,
    "readingTime": null
   },
   "PEKINA MOTEN": {
-   "hfdi": 3,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 26.6,
-   "wind": 4.8,
+   "hfdi": 3.3,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 27.4,
+   "wind": 5.3,
    "gust": 6.8,
-   "dir": "NW",
-   "rh": 28.9
+   "dir": "NE",
+   "rh": 27.8
   },
   "PIRIE SOUTH JOHNS": {
    "hfdi": 2.5,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 23.1,
-   "wind": 7.3,
-   "gust": 13.7,
-   "dir": "E",
-   "rh": 51
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 22.3,
+   "wind": 8.3,
+   "gust": 12.9,
+   "dir": "NE",
+   "rh": 55.2
   },
   "Pt GERMEIN POLE": {
-   "hfdi": 0.6,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 21.9,
-   "wind": 1.8,
-   "gust": 2,
+   "hfdi": 1.4,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 22.4,
+   "wind": 6.6,
+   "gust": 14.3,
    "dir": "W",
-   "rh": 86.4
+   "rh": 83.6
   },
   "QUORN KYOOTA": {
-   "hfdi": 3.3,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 23.9,
-   "wind": 7.5,
-   "gust": 9.9,
+   "hfdi": 2.8,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 25.5,
+   "wind": 5.5,
+   "gust": 8.3,
    "dir": "W",
-   "rh": 37.5
+   "rh": 34.8
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 4.2,
-   "readingTime": "13 Dec 26 ,Sun 7:15AM",
-   "temp": 25.9,
-   "wind": 8.4,
-   "gust": 8.4,
+   "hfdi": 5.2,
+   "readingTime": "13 Dec 26 ,Sun 7:30AM",
+   "temp": 25.5,
+   "wind": 10.8,
+   "gust": 10.8,
    "dir": "NE",
-   "rh": 28.2
+   "rh": 28.8
   },
   "TARCOWIE BATERSBY": {
-   "hfdi": 11.1,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 26.5,
-   "wind": 18.6,
-   "gust": 23,
+   "hfdi": 13.3,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 27.4,
+   "wind": 20.3,
+   "gust": 25.6,
    "dir": "E",
-   "rh": 29.7
+   "rh": 28.1
   },
   "UNFS TRIAL SITE": {
    "hfdi": null,
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 5.3,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 24.9,
-   "wind": 12.4,
-   "gust": 18.5,
+   "hfdi": 4.8,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 26,
+   "wind": 10.5,
+   "gust": 15.5,
    "dir": "E",
-   "rh": 39.4
+   "rh": 36.6
   },
   "WILMINGTON FOULIS": {
-   "hfdi": 1.2,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 21.4,
-   "wind": 2.3,
-   "gust": 2.5,
-   "dir": "W",
-   "rh": 45
+   "hfdi": 2,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 24.8,
+   "wind": 3.7,
+   "gust": 4.4,
+   "dir": "S",
+   "rh": 37.1
   },
   "YANIDAH HEASLIP": {
-   "hfdi": 4.5,
-   "readingTime": "13 Dec 26 ,Sun 7:00AM",
-   "temp": 28,
-   "wind": 7.6,
-   "gust": 9.8,
-   "dir": "NE",
-   "rh": 27.9
+   "hfdi": 4.2,
+   "readingTime": "13 Dec 26 ,Sun 7:15AM",
+   "temp": 28.6,
+   "wind": 6.7,
+   "gust": 8.5,
+   "dir": "N",
+   "rh": 27
   },
   "YONGALA AG": {
-   "hfdi": 1.1,
-   "readingTime": "13 Dec 26 ,Sun 7:15AM",
-   "temp": 27.9,
-   "wind": 0.8,
-   "gust": 2.7,
+   "hfdi": 1.5,
+   "readingTime": "13 Dec 26 ,Sun 7:30AM",
+   "temp": 28,
+   "wind": 1.7,
+   "gust": 2.8,
    "dir": "NE",
-   "rh": 31.8
+   "rh": 31.1
   }
  },
  "fireBans": {

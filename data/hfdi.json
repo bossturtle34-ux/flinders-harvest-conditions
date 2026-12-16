@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:53:06.832Z",
+ "updated": "2026-12-16T05:59:03.970Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -57,12 +57,12 @@
   },
   "CALTOWIE NTH BOTTRALL": {
    "hfdi": 20.8,
-   "readingTime": "16 Dec 26 ,Wed 4:00PM",
-   "temp": 36.7,
-   "wind": 20.2,
-   "gust": 29.5,
+   "readingTime": "16 Dec 26 ,Wed 4:15PM",
+   "temp": 36.4,
+   "wind": 20.3,
+   "gust": 30.8,
    "dir": "W",
-   "rh": 19.9
+   "rh": 19.8
   },
   "COOMOOROO ELLERY": {
    "hfdi": 26,
@@ -141,13 +141,13 @@
    "rh": 25.9
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 14.3,
-   "readingTime": "16 Dec 26 ,Wed 4:15PM",
-   "temp": 35.4,
-   "wind": 18.6,
-   "gust": 28.5,
+   "hfdi": 20.5,
+   "readingTime": "16 Dec 26 ,Wed 4:30PM",
+   "temp": 34.5,
+   "wind": 24.4,
+   "gust": 27.5,
    "dir": "W",
-   "rh": 25.1
+   "rh": 26.1
   },
   "ORROROO CFS (SHELTERED SITE)": {
    "hfdi": 8.9,
@@ -199,13 +199,13 @@
    "rh": 29.2
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 6.5,
-   "readingTime": "16 Dec 26 ,Wed 4:15PM",
-   "temp": 33.7,
-   "wind": 9.2,
-   "gust": 9.2,
-   "dir": "SW",
-   "rh": 21.6
+   "hfdi": 7.7,
+   "readingTime": "16 Dec 26 ,Wed 4:30PM",
+   "temp": 33.2,
+   "wind": 11,
+   "gust": 11,
+   "dir": "W",
+   "rh": 22
   },
   "TARCOWIE BATERSBY": {
    "hfdi": 14.3,
@@ -248,13 +248,13 @@
    "rh": 19.3
   },
   "YONGALA AG": {
-   "hfdi": 11.4,
-   "readingTime": "16 Dec 26 ,Wed 4:15PM",
-   "temp": 35.6,
-   "wind": 15.6,
-   "gust": 18,
-   "dir": "W",
-   "rh": 25.3
+   "hfdi": 9.2,
+   "readingTime": "16 Dec 26 ,Wed 4:30PM",
+   "temp": 34.8,
+   "wind": 13.5,
+   "gust": 15.1,
+   "dir": "SW",
+   "rh": 25.8
   }
  },
  "fireBans": {
@@ -270,9 +270,9 @@
    "tfb": false,
    "rating": "High"
   },
-  "NORTH EAST PASTORAL": {
+  "UPPER SOUTH EAST": {
    "tfb": false,
-   "rating": "Moderate"
+   "rating": "High"
   },
   "YORKE PENINSULA": {
    "tfb": false,
@@ -282,11 +282,15 @@
    "tfb": false,
    "rating": "Moderate"
   },
-  "UPPER SOUTH EAST": {
+  "MID NORTH": {
    "tfb": false,
    "rating": "High"
   },
-  "MID NORTH": {
+  "NORTH EAST PASTORAL": {
+   "tfb": false,
+   "rating": "Moderate"
+  },
+  "WEST COAST": {
    "tfb": false,
    "rating": "High"
   },
@@ -298,17 +302,13 @@
    "tfb": false,
    "rating": "High"
   },
-  "WEST COAST": {
+  "MURRAYLANDS": {
    "tfb": false,
    "rating": "High"
   },
   "LOWER SOUTH EAST": {
    "tfb": false,
    "rating": "Moderate"
-  },
-  "MURRAYLANDS": {
-   "tfb": false,
-   "rating": "High"
   },
   "ADELAIDE METROPOLITAN": {
    "tfb": false,

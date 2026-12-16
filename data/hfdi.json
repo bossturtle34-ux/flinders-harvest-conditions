@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:51:58.890Z",
+ "updated": "2026-12-16T21:57:34.514Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -56,13 +56,13 @@
    "rh": 45.2
   },
   "CALTOWIE NTH BOTTRALL": {
-   "hfdi": 2.9,
-   "readingTime": "17 Dec 26 ,Thu 8:00AM",
-   "temp": 26.5,
-   "wind": 7.1,
-   "gust": 10.9,
-   "dir": "SE",
-   "rh": 46.5
+   "hfdi": 2.8,
+   "readingTime": "17 Dec 26 ,Thu 8:15AM",
+   "temp": 27.7,
+   "wind": 6.3,
+   "gust": 8.5,
+   "dir": "S",
+   "rh": 44.5
   },
   "COOMOOROO ELLERY": {
    "hfdi": 4.3,
@@ -105,13 +105,13 @@
    "rh": 46.3
   },
   "MAMBRAY CREEK MUDGE": {
-   "hfdi": 2.6,
-   "readingTime": "17 Dec 26 ,Thu 8:00AM",
-   "temp": 26.9,
-   "wind": 8.6,
-   "gust": 12.7,
+   "hfdi": 4.3,
+   "readingTime": "17 Dec 26 ,Thu 8:15AM",
+   "temp": 27,
+   "wind": 14.9,
+   "gust": 20.4,
    "dir": "SW",
-   "rh": 65.9
+   "rh": 70.9
   },
   "MANNANARIE CLARK": {
    "hfdi": 4.9,
@@ -163,31 +163,31 @@
    "readingTime": null
   },
   "PEKINA MOTEN": {
-   "hfdi": 4.3,
-   "readingTime": "17 Dec 26 ,Thu 8:00AM",
+   "hfdi": 3.9,
+   "readingTime": "17 Dec 26 ,Thu 8:15AM",
    "temp": 27,
-   "wind": 10.6,
-   "gust": 12.5,
+   "wind": 9.6,
+   "gust": 11.7,
    "dir": "W",
-   "rh": 45.1
+   "rh": 45.6
   },
   "PIRIE SOUTH JOHNS": {
-   "hfdi": 4.7,
-   "readingTime": "17 Dec 26 ,Thu 8:00AM",
-   "temp": 26,
-   "wind": 15.9,
-   "gust": 19.9,
-   "dir": "SW",
-   "rh": 69.2
+   "hfdi": 6.1,
+   "readingTime": "17 Dec 26 ,Thu 8:15AM",
+   "temp": 27.1,
+   "wind": 18.2,
+   "gust": 23.2,
+   "dir": "S",
+   "rh": 64.5
   },
   "Pt GERMEIN POLE": {
-   "hfdi": 0.4,
-   "readingTime": "17 Dec 26 ,Thu 8:00AM",
-   "temp": 26.3,
-   "wind": 0,
-   "gust": 0,
-   "dir": "SW",
-   "rh": 70.5
+   "hfdi": 3.2,
+   "readingTime": "17 Dec 26 ,Thu 8:15AM",
+   "temp": 26.6,
+   "wind": 11.3,
+   "gust": 18.4,
+   "dir": "S",
+   "rh": 68.5
   },
   "QUORN KYOOTA": {
    "hfdi": 7.7,
@@ -248,13 +248,13 @@
    "rh": 50.1
   },
   "YONGALA AG": {
-   "hfdi": 6.3,
-   "readingTime": "17 Dec 26 ,Thu 8:15AM",
-   "temp": 27.6,
-   "wind": 15.8,
-   "gust": 19.9,
+   "hfdi": 6.9,
+   "readingTime": "17 Dec 26 ,Thu 8:30AM",
+   "temp": 29.1,
+   "wind": 16.1,
+   "gust": 21,
    "dir": "SW",
-   "rh": 46.6
+   "rh": 44.6
   }
  },
  "fireBans": {

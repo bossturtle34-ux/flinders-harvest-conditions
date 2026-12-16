@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:52:59.854Z",
+ "updated": "2026-12-16T20:10:04.968Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -132,22 +132,22 @@
    "rh": 52.8
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 2.6,
-   "readingTime": "17 Dec 26 ,Thu 6:15AM",
-   "temp": 24.5,
-   "wind": 7.8,
-   "gust": 8.4,
-   "dir": "N",
-   "rh": 54.6
+   "hfdi": 3,
+   "readingTime": "17 Dec 26 ,Thu 6:30AM",
+   "temp": 24.3,
+   "wind": 9.3,
+   "gust": 10.8,
+   "dir": "NW",
+   "rh": 55.8
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 2,
-   "readingTime": "17 Dec 26 ,Thu 6:15AM",
-   "temp": 23.4,
-   "wind": 7,
-   "gust": 8,
-   "dir": "SW",
-   "rh": 59.1
+   "hfdi": 2.1,
+   "readingTime": "17 Dec 26 ,Thu 6:30AM",
+   "temp": 23.6,
+   "wind": 7.5,
+   "gust": 8.3,
+   "dir": "S",
+   "rh": 58.2
   },
   "ORROROO CFS (SHELTERED SITE)": {
    "hfdi": 1.9,
@@ -190,22 +190,22 @@
    "rh": 63.4
   },
   "QUORN KYOOTA": {
-   "hfdi": 1.6,
-   "readingTime": "17 Dec 26 ,Thu 6:00AM",
-   "temp": 23.9,
-   "wind": 4.1,
-   "gust": 6.3,
-   "dir": "W",
-   "rh": 53.5
+   "hfdi": 1.9,
+   "readingTime": "17 Dec 26 ,Thu 6:30AM",
+   "temp": 25,
+   "wind": 4.4,
+   "gust": 6.9,
+   "dir": "NW",
+   "rh": 49.1
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 2.2,
-   "readingTime": "17 Dec 26 ,Thu 6:15AM",
-   "temp": 21.3,
-   "wind": 8.4,
-   "gust": 8.4,
+   "hfdi": 3.1,
+   "readingTime": "17 Dec 26 ,Thu 6:30AM",
+   "temp": 21.9,
+   "wind": 11,
+   "gust": 11,
    "dir": "S",
-   "rh": 57.1
+   "rh": 54.9
   },
   "TARCOWIE BATERSBY": {
    "hfdi": 3.4,
@@ -248,13 +248,13 @@
    "rh": 76
   },
   "YONGALA AG": {
-   "hfdi": 1.6,
-   "readingTime": "17 Dec 26 ,Thu 6:15AM",
-   "temp": 22.5,
-   "wind": 5.1,
-   "gust": 6.1,
+   "hfdi": 2.2,
+   "readingTime": "17 Dec 26 ,Thu 6:30AM",
+   "temp": 22.6,
+   "wind": 7.6,
+   "gust": 9.7,
    "dir": "S",
-   "rh": 56.3
+   "rh": 54.8
   }
  },
  "fireBans": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:14:58.439Z",
+ "updated": "2026-12-17T15:24:21.217Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -97,12 +97,12 @@
   },
   "LAURA CFS": {
    "hfdi": 0.3,
-   "readingTime": "18 Dec 26 ,Fri 1:30AM",
-   "temp": 13.3,
+   "readingTime": "18 Dec 26 ,Fri 1:45AM",
+   "temp": 12.5,
    "wind": 0,
    "gust": 0,
    "dir": "SW",
-   "rh": 59.4
+   "rh": 61
   },
   "MAMBRAY CREEK MUDGE": {
    "hfdi": 2.5,
@@ -114,13 +114,13 @@
    "rh": 69.2
   },
   "MANNANARIE CLARK": {
-   "hfdi": 0.8,
-   "readingTime": "18 Dec 26 ,Fri 1:30AM",
-   "temp": 14.1,
-   "wind": 1.8,
-   "gust": 2.2,
+   "hfdi": 1.4,
+   "readingTime": "18 Dec 26 ,Fri 1:45AM",
+   "temp": 14.7,
+   "wind": 4.9,
+   "gust": 6.6,
    "dir": "E",
-   "rh": 50.7
+   "rh": 53.6
   },
   "MELROSE NOTTLE": {
    "hfdi": 1.8,
@@ -190,13 +190,13 @@
    "rh": 64.3
   },
   "QUORN KYOOTA": {
-   "hfdi": 3.7,
-   "readingTime": "18 Dec 26 ,Fri 1:30AM",
-   "temp": 20.1,
-   "wind": 11,
-   "gust": 19.6,
-   "dir": "SE",
-   "rh": 44.6
+   "hfdi": 3.4,
+   "readingTime": "18 Dec 26 ,Fri 1:45AM",
+   "temp": 19.8,
+   "wind": 10.8,
+   "gust": 18.5,
+   "dir": "S",
+   "rh": 47.9
   },
   "SA BELALIE NORTH CRAWFORD": {
    "hfdi": 4.9,
@@ -221,13 +221,13 @@
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 3.9,
-   "readingTime": "18 Dec 26 ,Fri 1:30AM",
-   "temp": 15.7,
-   "wind": 15.4,
-   "gust": 20.7,
+   "hfdi": 4.2,
+   "readingTime": "18 Dec 26 ,Fri 1:45AM",
+   "temp": 15.4,
+   "wind": 16.9,
+   "gust": 22.9,
    "dir": "SE",
-   "rh": 59
+   "rh": 61.2
   },
   "WILMINGTON FOULIS": {
    "hfdi": 1.2,

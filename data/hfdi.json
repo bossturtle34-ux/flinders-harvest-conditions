@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:42:40.628Z",
+ "updated": "2026-12-18T23:48:10.922Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -96,13 +96,13 @@
    "rh": 25.9
   },
   "LAURA CFS": {
-   "hfdi": 5.8,
-   "readingTime": "19 Dec 26 ,Sat 10:00AM",
-   "temp": 23.7,
-   "wind": 11.4,
-   "gust": 12.6,
-   "dir": "S",
-   "rh": 29
+   "hfdi": 5.7,
+   "readingTime": "19 Dec 26 ,Sat 10:15AM",
+   "temp": 24.6,
+   "wind": 10.3,
+   "gust": 13.6,
+   "dir": "SW",
+   "rh": 25.7
   },
   "MAMBRAY CREEK MUDGE": {
    "hfdi": 9.3,
@@ -132,22 +132,22 @@
    "rh": 23.7
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 7.8,
-   "readingTime": "19 Dec 26 ,Sat 10:00AM",
-   "temp": 24.7,
-   "wind": 13,
-   "gust": 17.3,
+   "hfdi": 9.5,
+   "readingTime": "19 Dec 26 ,Sat 10:15AM",
+   "temp": 25.2,
+   "wind": 15.2,
+   "gust": 19.3,
    "dir": "S",
-   "rh": 23.4
+   "rh": 23.2
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 6.6,
-   "readingTime": "19 Dec 26 ,Sat 10:00AM",
-   "temp": 24,
-   "wind": 13.4,
-   "gust": 16.6,
-   "dir": "E",
-   "rh": 26.8
+   "hfdi": 12,
+   "readingTime": "19 Dec 26 ,Sat 10:15AM",
+   "temp": 24.6,
+   "wind": 19.2,
+   "gust": 25.2,
+   "dir": "SE",
+   "rh": 22.1
   },
   "ORROROO CFS (SHELTERED SITE)": {
    "hfdi": 8,
@@ -199,13 +199,13 @@
    "rh": 33.2
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 13.4,
-   "readingTime": "19 Dec 26 ,Sat 10:00AM",
-   "temp": 22.6,
-   "wind": 20,
-   "gust": 20,
-   "dir": "S",
-   "rh": 17.6
+   "hfdi": 19,
+   "readingTime": "19 Dec 26 ,Sat 10:15AM",
+   "temp": 23.5,
+   "wind": 24.3,
+   "gust": 24.3,
+   "dir": "SE",
+   "rh": 16.4
   },
   "TARCOWIE BATERSBY": {
    "hfdi": 10.7,
@@ -221,13 +221,13 @@
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 11.7,
-   "readingTime": "19 Dec 26 ,Sat 10:00AM",
-   "temp": 25.2,
-   "wind": 18.7,
-   "gust": 28.2,
+   "hfdi": 11.4,
+   "readingTime": "19 Dec 26 ,Sat 10:15AM",
+   "temp": 25.7,
+   "wind": 17.9,
+   "gust": 27,
    "dir": "SE",
-   "rh": 26
+   "rh": 25.3
   },
   "WILMINGTON FOULIS": {
    "hfdi": 5.9,
@@ -248,13 +248,13 @@
    "rh": 22.1
   },
   "YONGALA AG": {
-   "hfdi": 11.6,
-   "readingTime": "19 Dec 26 ,Sat 10:00AM",
-   "temp": 24.8,
-   "wind": 19.3,
-   "gust": 21.4,
+   "hfdi": 15.6,
+   "readingTime": "19 Dec 26 ,Sat 10:15AM",
+   "temp": 25.1,
+   "wind": 22.6,
+   "gust": 34.3,
    "dir": "SE",
-   "rh": 23.8
+   "rh": 21.4
   }
  },
  "fireBans": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:13:09.551Z",
+ "updated": "2026-12-18T15:22:39.269Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -87,22 +87,22 @@
    "readingTime": null
   },
   "GLADSTONE LIONS": {
-   "hfdi": 2.7,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": 16.5,
-   "wind": 9.7,
-   "gust": 10.2,
-   "dir": "S",
-   "rh": 50.5
+   "hfdi": 3,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 15.9,
+   "wind": 11.6,
+   "gust": 13.1,
+   "dir": "SE",
+   "rh": 55
   },
   "LAURA CFS": {
-   "hfdi": 1.1,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": 14.6,
-   "wind": 4.4,
-   "gust": 4.5,
-   "dir": "W",
-   "rh": 65
+   "hfdi": 0.7,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 14.8,
+   "wind": 1.8,
+   "gust": 1.8,
+   "dir": "NW",
+   "rh": 62.7
   },
   "MAMBRAY CREEK MUDGE": {
    "hfdi": 2.8,
@@ -114,49 +114,49 @@
    "rh": 66.3
   },
   "MANNANARIE CLARK": {
-   "hfdi": 5.4,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": 18,
-   "wind": 16.5,
-   "gust": 21.5,
+   "hfdi": 2.6,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 17.2,
+   "wind": 8.7,
+   "gust": 11,
    "dir": "SE",
-   "rh": 47.4
+   "rh": 47.2
   },
   "MELROSE NOTTLE": {
-   "hfdi": 2.1,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": 14.8,
-   "wind": 9.1,
-   "gust": 10.8,
+   "hfdi": 1.9,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 13.8,
+   "wind": 8.9,
+   "gust": 10.1,
    "dir": "S",
-   "rh": 59.7
+   "rh": 62.8
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 3.2,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": 18.1,
-   "wind": 10.4,
-   "gust": 13.2,
+   "hfdi": 8.3,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 19.3,
+   "wind": 20.8,
+   "gust": 24.4,
    "dir": "E",
-   "rh": 47.9
+   "rh": 43
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": null,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": null,
+   "hfdi": 0.3,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 15.5,
    "wind": 0,
    "gust": 0,
    "dir": "SE",
-   "rh": null
+   "rh": 57.6
   },
   "ORROROO CFS (SHELTERED SITE)": {
-   "hfdi": 4.5,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": 17.8,
-   "wind": 14.9,
-   "gust": 18.7,
+   "hfdi": 4.2,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 17.3,
+   "wind": 14.6,
+   "gust": 19.4,
    "dir": "E",
-   "rh": 51
+   "rh": 52.3
   },
   "ORROROO EAST NICHOLAS": {
    "hfdi": null,
@@ -221,13 +221,13 @@
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 2.4,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": 16.6,
-   "wind": 10.4,
-   "gust": 15.6,
-   "dir": "SE",
-   "rh": 63.9
+   "hfdi": 2.2,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 16.3,
+   "wind": 9.7,
+   "gust": 12.7,
+   "dir": "E",
+   "rh": 64.1
   },
   "WILMINGTON FOULIS": {
    "hfdi": 2,
@@ -239,13 +239,13 @@
    "rh": 48
   },
   "YANIDAH HEASLIP": {
-   "hfdi": 1,
-   "readingTime": "19 Dec 26 ,Sat 1:30AM",
-   "temp": 15.3,
-   "wind": 3.4,
-   "gust": 4,
-   "dir": "S",
-   "rh": 58.9
+   "hfdi": 0.9,
+   "readingTime": "19 Dec 26 ,Sat 1:45AM",
+   "temp": 15,
+   "wind": 2.6,
+   "gust": 4.1,
+   "dir": "SE",
+   "rh": 60.1
   },
   "YONGALA AG": {
    "hfdi": 6.9,

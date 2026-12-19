@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:45:57.024Z",
+ "updated": "2026-12-19T10:50:07.459Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -97,12 +97,12 @@
   },
   "LAURA CFS": {
    "hfdi": 4,
-   "readingTime": "19 Dec 26 ,Sat 9:00PM",
-   "temp": 22.3,
-   "wind": 12.8,
-   "gust": 16.5,
+   "readingTime": "19 Dec 26 ,Sat 9:15PM",
+   "temp": 21.9,
+   "wind": 13.4,
+   "gust": 15.8,
    "dir": "S",
-   "rh": 54.9
+   "rh": 56.6
   },
   "MAMBRAY CREEK MUDGE": {
    "hfdi": 8.4,
@@ -208,13 +208,13 @@
    "rh": 23.3
   },
   "TARCOWIE BATERSBY": {
-   "hfdi": 8.8,
-   "readingTime": "19 Dec 26 ,Sat 9:00PM",
-   "temp": 24.6,
-   "wind": 13.9,
-   "gust": 16.2,
+   "hfdi": 9.9,
+   "readingTime": "19 Dec 26 ,Sat 9:15PM",
+   "temp": 24.4,
+   "wind": 15.5,
+   "gust": 22,
    "dir": "SE",
-   "rh": 21.2
+   "rh": 21.3
   },
   "UNFS TRIAL SITE": {
    "hfdi": null,
@@ -230,22 +230,22 @@
    "rh": 61.2
   },
   "WILMINGTON FOULIS": {
-   "hfdi": 2.6,
-   "readingTime": "19 Dec 26 ,Sat 9:00PM",
-   "temp": 25.5,
-   "wind": 2.8,
-   "gust": 3.4,
+   "hfdi": 3.2,
+   "readingTime": "19 Dec 26 ,Sat 9:15PM",
+   "temp": 22.9,
+   "wind": 5,
+   "gust": 5.5,
    "dir": "SW",
-   "rh": 19.5
+   "rh": 21.6
   },
   "YANIDAH HEASLIP": {
-   "hfdi": 4.6,
-   "readingTime": "19 Dec 26 ,Sat 9:00PM",
-   "temp": 23.5,
-   "wind": 9.2,
-   "gust": 11.7,
-   "dir": "S",
-   "rh": 29.3
+   "hfdi": 3.8,
+   "readingTime": "19 Dec 26 ,Sat 9:15PM",
+   "temp": 23.2,
+   "wind": 10.3,
+   "gust": 13.1,
+   "dir": "SW",
+   "rh": 44.7
   },
   "YONGALA AG": {
    "hfdi": 5.1,

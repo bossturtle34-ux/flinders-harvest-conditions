@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:22:46.522Z",
+ "updated": "2026-12-19T18:27:24.098Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -56,22 +56,22 @@
    "rh": 46.1
   },
   "CALTOWIE NTH BOTTRALL": {
-   "hfdi": 10.5,
-   "readingTime": "20 Dec 26 ,Sun 4:30AM",
-   "temp": 21,
-   "wind": 21.2,
-   "gust": 27.9,
-   "dir": "SE",
-   "rh": 33.8
+   "hfdi": 10.9,
+   "readingTime": "20 Dec 26 ,Sun 4:45AM",
+   "temp": 20.8,
+   "wind": 21.8,
+   "gust": 27.4,
+   "dir": "E",
+   "rh": 34
   },
   "COOMOOROO ELLERY": {
-   "hfdi": 11.7,
-   "readingTime": "20 Dec 26 ,Sun 4:30AM",
-   "temp": 19.9,
-   "wind": 25.2,
-   "gust": 26.8,
+   "hfdi": 11.9,
+   "readingTime": "20 Dec 26 ,Sun 4:45AM",
+   "temp": 19.6,
+   "wind": 25.8,
+   "gust": 28.6,
    "dir": "E",
-   "rh": 40.8
+   "rh": 41.4
   },
   "GEORGETOWN CRAWFORD": {
    "hfdi": 13.3,
@@ -105,13 +105,13 @@
    "rh": 81.3
   },
   "MAMBRAY CREEK MUDGE": {
-   "hfdi": 2.4,
-   "readingTime": "20 Dec 26 ,Sun 4:30AM",
-   "temp": 21.6,
-   "wind": 6.9,
-   "gust": 13.4,
+   "hfdi": 4.9,
+   "readingTime": "20 Dec 26 ,Sun 4:45AM",
+   "temp": 23.1,
+   "wind": 11.8,
+   "gust": 17,
    "dir": "SE",
-   "rh": 48.8
+   "rh": 38.3
   },
   "MANNANARIE CLARK": {
    "hfdi": 10.5,
@@ -248,13 +248,13 @@
    "rh": 50.6
   },
   "YONGALA AG": {
-   "hfdi": 5.4,
-   "readingTime": "20 Dec 26 ,Sun 4:45AM",
+   "hfdi": 5.7,
+   "readingTime": "20 Dec 26 ,Sun 5:00AM",
    "temp": 17.6,
-   "wind": 17,
-   "gust": 22.1,
+   "wind": 17.6,
+   "gust": 22.7,
    "dir": "SE",
-   "rh": 44.3
+   "rh": 44.1
   }
  },
  "fireBans": {

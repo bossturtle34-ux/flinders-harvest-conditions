@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:08:27.248Z",
+ "updated": "2026-12-23T23:16:52.003Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -56,22 +56,22 @@
    "rh": 50.2
   },
   "CALTOWIE NTH BOTTRALL": {
-   "hfdi": 5.7,
-   "readingTime": "24 Dec 26 ,Thu 9:15AM",
-   "temp": 15.4,
+   "hfdi": 5.8,
+   "readingTime": "24 Dec 26 ,Thu 9:30AM",
+   "temp": 15.8,
    "wind": 19.5,
-   "gust": 25.2,
-   "dir": "SE",
-   "rh": 53.5
+   "gust": 29,
+   "dir": "S",
+   "rh": 52.7
   },
   "COOMOOROO ELLERY": {
-   "hfdi": 5.7,
-   "readingTime": "24 Dec 26 ,Thu 9:15AM",
-   "temp": 15.1,
-   "wind": 20.1,
-   "gust": 22.4,
+   "hfdi": 5.8,
+   "readingTime": "24 Dec 26 ,Thu 9:30AM",
+   "temp": 15.5,
+   "wind": 19.5,
+   "gust": 21.7,
    "dir": "SE",
-   "rh": 55.5
+   "rh": 53.2
   },
   "GEORGETOWN CRAWFORD": {
    "hfdi": 8.2,
@@ -132,22 +132,22 @@
    "rh": 48.4
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 4.7,
-   "readingTime": "24 Dec 26 ,Thu 9:30AM",
-   "temp": 15.9,
-   "wind": 16.6,
-   "gust": 21,
-   "dir": "S",
-   "rh": 52.8
+   "hfdi": 4.6,
+   "readingTime": "24 Dec 26 ,Thu 9:45AM",
+   "temp": 16.2,
+   "wind": 15.9,
+   "gust": 18.6,
+   "dir": "SE",
+   "rh": 50.9
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 9.8,
-   "readingTime": "24 Dec 26 ,Thu 9:30AM",
-   "temp": 15.6,
-   "wind": 28.5,
-   "gust": 31.6,
+   "hfdi": 10.3,
+   "readingTime": "24 Dec 26 ,Thu 9:45AM",
+   "temp": 16.1,
+   "wind": 28.6,
+   "gust": 33.5,
    "dir": "S",
-   "rh": 52.5
+   "rh": 50.6
   },
   "ORROROO CFS (SHELTERED SITE)": {
    "hfdi": 4.7,
@@ -199,13 +199,13 @@
    "rh": 48.7
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 4.2,
-   "readingTime": "24 Dec 26 ,Thu 9:30AM",
-   "temp": 13.4,
-   "wind": 17.5,
-   "gust": 17.5,
+   "hfdi": 3.2,
+   "readingTime": "24 Dec 26 ,Thu 9:45AM",
+   "temp": 13.5,
+   "wind": 13.7,
+   "gust": 13.7,
    "dir": "S",
-   "rh": 55.1
+   "rh": 52.4
   },
   "TARCOWIE BATERSBY": {
    "hfdi": 5.8,
@@ -248,13 +248,13 @@
    "rh": 51.8
   },
   "YONGALA AG": {
-   "hfdi": 5.5,
-   "readingTime": "24 Dec 26 ,Thu 9:30AM",
-   "temp": 15.9,
-   "wind": 18.9,
-   "gust": 20.2,
+   "hfdi": 7.3,
+   "readingTime": "24 Dec 26 ,Thu 9:45AM",
+   "temp": 16.6,
+   "wind": 22.1,
+   "gust": 26.7,
    "dir": "S",
-   "rh": 49.1
+   "rh": 46.8
   }
  },
  "fireBans": {

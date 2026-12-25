@@ -129,7 +129,7 @@
    "wind": 8.6,
    "gust": 11.3,
    "dir": "S",
-   "rh": 90.1
+   "rh": 90
   },
   "MORCHARD KOCH BREEZY HILL": {
    "hfdi": 2.5,
@@ -221,13 +221,13 @@
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 3.1,
-   "readingTime": "26 Dec 26 ,Sat 3:45AM",
-   "temp": 15.4,
-   "wind": 16.6,
-   "gust": 21.9,
+   "hfdi": 2.3,
+   "readingTime": "26 Dec 26 ,Sat 4:00AM",
+   "temp": 15.1,
+   "wind": 13.1,
+   "gust": 18.8,
    "dir": "E",
-   "rh": 81.7
+   "rh": 82.6
   },
   "WILMINGTON FOULIS": {
    "hfdi": 0.7,

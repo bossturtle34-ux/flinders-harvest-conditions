@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:53:18.727Z",
+ "updated": "2026-12-25T11:57:46.074Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -74,13 +74,13 @@
    "rh": 53.7
   },
   "GEORGETOWN CRAWFORD": {
-   "hfdi": 3.1,
-   "readingTime": "25 Dec 26 ,Fri 10:00PM",
-   "temp": 16.6,
-   "wind": 13.3,
-   "gust": 14.4,
+   "hfdi": 2.4,
+   "readingTime": "25 Dec 26 ,Fri 10:15PM",
+   "temp": 16.2,
+   "wind": 10.8,
+   "gust": 13.2,
    "dir": "SE",
-   "rh": 64
+   "rh": 65.7
   },
   "GEORGETOWN": {
    "hfdi": null,
@@ -249,12 +249,12 @@
   },
   "YONGALA AG": {
    "hfdi": 1.6,
-   "readingTime": "25 Dec 26 ,Fri 10:15PM",
-   "temp": 13.3,
-   "wind": 5.9,
-   "gust": 6.8,
+   "readingTime": "25 Dec 26 ,Fri 10:30PM",
+   "temp": 13.4,
+   "wind": 6,
+   "gust": 6.7,
    "dir": "SW",
-   "rh": 44.2
+   "rh": 46.3
   }
  },
  "fireBans": {

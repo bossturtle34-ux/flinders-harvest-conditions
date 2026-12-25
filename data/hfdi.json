@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:07:34.830Z",
+ "updated": "2026-12-25T21:14:56.313Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -57,21 +57,21 @@
   },
   "CALTOWIE NTH BOTTRALL": {
    "hfdi": 3.9,
-   "readingTime": "26 Dec 26 ,Sat 7:15AM",
-   "temp": 17.4,
-   "wind": 14.3,
-   "gust": 18.8,
+   "readingTime": "26 Dec 26 ,Sat 7:30AM",
+   "temp": 18.2,
+   "wind": 13.8,
+   "gust": 19.9,
    "dir": "E",
-   "rh": 55.9
+   "rh": 53.6
   },
   "COOMOOROO ELLERY": {
-   "hfdi": 6.2,
-   "readingTime": "26 Dec 26 ,Sat 7:15AM",
-   "temp": 17.2,
-   "wind": 21,
-   "gust": 22.8,
+   "hfdi": 7.3,
+   "readingTime": "26 Dec 26 ,Sat 7:30AM",
+   "temp": 17.9,
+   "wind": 22.6,
+   "gust": 24.8,
    "dir": "E",
-   "rh": 58.6
+   "rh": 56.3
   },
   "GEORGETOWN CRAWFORD": {
    "hfdi": 5.5,
@@ -105,13 +105,13 @@
    "rh": 87.1
   },
   "MAMBRAY CREEK MUDGE": {
-   "hfdi": 1772.4,
-   "readingTime": "26 Dec 26 ,Sat 7:15AM",
-   "temp": 16.5,
+   "hfdi": 1961.5,
+   "readingTime": "26 Dec 26 ,Sat 7:30AM",
+   "temp": 17.5,
    "wind": 200,
    "gust": 200,
-   "dir": "E",
-   "rh": 86.3
+   "dir": "N",
+   "rh": 80.5
   },
   "MANNANARIE CLARK": {
    "hfdi": 1.3,
@@ -132,22 +132,22 @@
    "rh": 72.5
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 6,
-   "readingTime": "26 Dec 26 ,Sat 7:30AM",
-   "temp": 18.8,
-   "wind": 18.4,
-   "gust": 21.9,
+   "hfdi": 6.2,
+   "readingTime": "26 Dec 26 ,Sat 7:45AM",
+   "temp": 19.8,
+   "wind": 18,
+   "gust": 20.9,
    "dir": "E",
-   "rh": 51.3
+   "rh": 49.1
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 1.7,
-   "readingTime": "26 Dec 26 ,Sat 7:30AM",
-   "temp": 17,
-   "wind": 7.7,
-   "gust": 9.3,
+   "hfdi": 1.4,
+   "readingTime": "26 Dec 26 ,Sat 7:45AM",
+   "temp": 18,
+   "wind": 5.9,
+   "gust": 7.7,
    "dir": "S",
-   "rh": 62.8
+   "rh": 60.8
   },
   "ORROROO CFS (SHELTERED SITE)": {
    "hfdi": 3.8,
@@ -199,13 +199,13 @@
    "rh": 50.3
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 3.6,
-   "readingTime": "26 Dec 26 ,Sat 7:30AM",
-   "temp": 15.8,
-   "wind": 14.8,
-   "gust": 14.8,
+   "hfdi": 5.8,
+   "readingTime": "26 Dec 26 ,Sat 7:45AM",
+   "temp": 16.6,
+   "wind": 20.5,
+   "gust": 20.5,
    "dir": "E",
-   "rh": 56.6
+   "rh": 54.6
   },
   "TARCOWIE BATERSBY": {
    "hfdi": 6.1,
@@ -248,13 +248,13 @@
    "rh": 87.1
   },
   "YONGALA AG": {
-   "hfdi": 1.3,
-   "readingTime": "26 Dec 26 ,Sat 7:30AM",
-   "temp": 19,
-   "wind": 4.3,
-   "gust": 5.3,
+   "hfdi": 1.8,
+   "readingTime": "26 Dec 26 ,Sat 7:45AM",
+   "temp": 19.3,
+   "wind": 6.2,
+   "gust": 11.2,
    "dir": "SE",
-   "rh": 52
+   "rh": 51
   }
  },
  "fireBans": {

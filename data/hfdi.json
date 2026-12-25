@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:53:39.783Z",
+ "updated": "2026-12-25T17:00:22.951Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -56,13 +56,13 @@
    "rh": 72.6
   },
   "CALTOWIE NTH BOTTRALL": {
-   "hfdi": 0.8,
-   "readingTime": "26 Dec 26 ,Sat 3:00AM",
-   "temp": 11,
-   "wind": 4.9,
-   "gust": 6.1,
+   "hfdi": 1.1,
+   "readingTime": "26 Dec 26 ,Sat 3:15AM",
+   "temp": 10.6,
+   "wind": 7.5,
+   "gust": 8.9,
    "dir": "NE",
-   "rh": 85.7
+   "rh": 87
   },
   "COOMOOROO ELLERY": {
    "hfdi": 1.7,
@@ -132,22 +132,22 @@
    "rh": 88.8
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 2.4,
-   "readingTime": "26 Dec 26 ,Sat 3:15AM",
-   "temp": 13.6,
-   "wind": 12.4,
-   "gust": 14.5,
+   "hfdi": 2.2,
+   "readingTime": "26 Dec 26 ,Sat 3:30AM",
+   "temp": 14.2,
+   "wind": 10.4,
+   "gust": 12,
    "dir": "SE",
-   "rh": 69.3
+   "rh": 65.6
   },
   "MURRAYTOWN ORROCK": {
-   "hfdi": 1.1,
-   "readingTime": "26 Dec 26 ,Sat 3:15AM",
-   "temp": 12.8,
-   "wind": 6.9,
-   "gust": 7.4,
-   "dir": "S",
-   "rh": 76.9
+   "hfdi": 0.2,
+   "readingTime": "26 Dec 26 ,Sat 3:30AM",
+   "temp": 12.5,
+   "wind": 0,
+   "gust": 0,
+   "dir": "SW",
+   "rh": 76.8
   },
   "ORROROO CFS (SHELTERED SITE)": {
    "hfdi": 2.2,
@@ -199,13 +199,13 @@
    "rh": 51
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 1.2,
-   "readingTime": "26 Dec 26 ,Sat 3:15AM",
-   "temp": 11.4,
-   "wind": 6.3,
-   "gust": 6.3,
+   "hfdi": 1.1,
+   "readingTime": "26 Dec 26 ,Sat 3:30AM",
+   "temp": 11.1,
+   "wind": 6,
+   "gust": 6,
    "dir": "E",
-   "rh": 66.9
+   "rh": 69.7
   },
   "TARCOWIE BATERSBY": {
    "hfdi": 1.6,
@@ -248,13 +248,13 @@
    "rh": 95.5
   },
   "YONGALA AG": {
-   "hfdi": 0.7,
-   "readingTime": "26 Dec 26 ,Sat 3:15AM",
-   "temp": 7.9,
-   "wind": 3.6,
-   "gust": 4.3,
+   "hfdi": 0.6,
+   "readingTime": "26 Dec 26 ,Sat 3:30AM",
+   "temp": 8.4,
+   "wind": 2.8,
+   "gust": 4,
    "dir": "SW",
-   "rh": 69.9
+   "rh": 71.1
   }
  },
  "fireBans": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:53:57.853Z",
+ "updated": "2026-12-26T05:59:35.003Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -132,12 +132,12 @@
    "rh": 24.1
   },
   "MORCHARD KOCH BREEZY HILL": {
-   "hfdi": 15.6,
-   "readingTime": "26 Dec 26 ,Sat 4:15PM",
-   "temp": 30.3,
-   "wind": 21.8,
-   "gust": 24.9,
-   "dir": "SW",
+   "hfdi": 15.7,
+   "readingTime": "26 Dec 26 ,Sat 4:30PM",
+   "temp": 30.1,
+   "wind": 22,
+   "gust": 28.3,
+   "dir": "W",
    "rh": 29.5
   },
   "MURRAYTOWN ORROCK": {
@@ -199,13 +199,13 @@
    "rh": 25.3
   },
   "SA BELALIE NORTH CRAWFORD": {
-   "hfdi": 13.6,
-   "readingTime": "26 Dec 26 ,Sat 4:15PM",
-   "temp": 30.1,
-   "wind": 18.6,
-   "gust": 18.6,
-   "dir": "SW",
-   "rh": 21.2
+   "hfdi": 12.3,
+   "readingTime": "26 Dec 26 ,Sat 4:30PM",
+   "temp": 29.7,
+   "wind": 17.5,
+   "gust": 17.5,
+   "dir": "S",
+   "rh": 21.1
   },
   "TARCOWIE BATERSBY": {
    "hfdi": 9.8,
@@ -248,13 +248,13 @@
    "rh": 24.5
   },
   "YONGALA AG": {
-   "hfdi": 9.6,
-   "readingTime": "26 Dec 26 ,Sat 4:15PM",
-   "temp": 32.7,
-   "wind": 14.1,
+   "hfdi": 9.1,
+   "readingTime": "26 Dec 26 ,Sat 4:30PM",
+   "temp": 32.1,
+   "wind": 13.9,
    "gust": 22.3,
    "dir": "SW",
-   "rh": 24.2
+   "rh": 24.5
   }
  },
  "fireBans": {
@@ -266,17 +266,13 @@
    "tfb": false,
    "rating": "Moderate"
   },
-  "NORTH EAST PASTORAL": {
-   "tfb": false,
-   "rating": "Moderate"
-  },
   "RIVERLAND": {
    "tfb": false,
    "rating": "High"
   },
-  "UPPER SOUTH EAST": {
+  "NORTH EAST PASTORAL": {
    "tfb": false,
-   "rating": "High"
+   "rating": "Moderate"
   },
   "YORKE PENINSULA": {
    "tfb": false,
@@ -286,11 +282,11 @@
    "tfb": false,
    "rating": "Moderate"
   },
-  "MID NORTH": {
+  "UPPER SOUTH EAST": {
    "tfb": false,
    "rating": "High"
   },
-  "WEST COAST": {
+  "MID NORTH": {
    "tfb": false,
    "rating": "High"
   },
@@ -299,6 +295,10 @@
    "rating": "High"
   },
   "FLINDERS": {
+   "tfb": false,
+   "rating": "High"
+  },
+  "WEST COAST": {
    "tfb": false,
    "rating": "High"
   },

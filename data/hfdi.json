@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:44:37.718Z",
+ "updated": "2026-12-26T11:49:24.043Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -96,13 +96,13 @@
    "rh": 44.7
   },
   "LAURA CFS": {
-   "hfdi": 2.1,
-   "readingTime": "26 Dec 26 ,Sat 10:00PM",
-   "temp": 19,
-   "wind": 6.4,
-   "gust": 6.7,
-   "dir": "SW",
-   "rh": 48.8
+   "hfdi": 1.5,
+   "readingTime": "26 Dec 26 ,Sat 10:15PM",
+   "temp": 18.5,
+   "wind": 4.5,
+   "gust": 4.6,
+   "dir": "S",
+   "rh": 50.7
   },
   "MAMBRAY CREEK MUDGE": {
    "hfdi": 1.6,
@@ -190,13 +190,13 @@
    "rh": 61.8
   },
   "QUORN KYOOTA": {
-   "hfdi": 3.7,
-   "readingTime": "26 Dec 26 ,Sat 10:00PM",
-   "temp": 22.2,
-   "wind": 11.7,
-   "gust": 15.2,
-   "dir": "SW",
-   "rh": 52.8
+   "hfdi": 3.8,
+   "readingTime": "26 Dec 26 ,Sat 10:15PM",
+   "temp": 21.9,
+   "wind": 12.3,
+   "gust": 16.1,
+   "dir": "W",
+   "rh": 53.5
   },
   "SA BELALIE NORTH CRAWFORD": {
    "hfdi": 2,
@@ -208,44 +208,44 @@
    "rh": 51.2
   },
   "TARCOWIE BATERSBY": {
-   "hfdi": 3.1,
-   "readingTime": "26 Dec 26 ,Sat 10:00PM",
-   "temp": 20.2,
-   "wind": 9.6,
-   "gust": 11.9,
+   "hfdi": 2.2,
+   "readingTime": "26 Dec 26 ,Sat 10:15PM",
+   "temp": 19.7,
+   "wind": 7,
+   "gust": 8.7,
    "dir": "SE",
-   "rh": 48.4
+   "rh": 49.3
   },
   "UNFS TRIAL SITE": {
    "hfdi": null,
    "readingTime": null
   },
   "WANDEARAH Nth CROUCH": {
-   "hfdi": 2,
-   "readingTime": "26 Dec 26 ,Sat 10:00PM",
-   "temp": 20.4,
-   "wind": 4.9,
-   "gust": 6.9,
-   "dir": "SE",
-   "rh": 41.7
+   "hfdi": 1.2,
+   "readingTime": "26 Dec 26 ,Sat 10:15PM",
+   "temp": 18.4,
+   "wind": 2.9,
+   "gust": 8,
+   "dir": "NE",
+   "rh": 47.3
   },
   "WILMINGTON FOULIS": {
-   "hfdi": 2.6,
-   "readingTime": "26 Dec 26 ,Sat 10:00PM",
-   "temp": 22.6,
-   "wind": 7.4,
-   "gust": 9.4,
+   "hfdi": 1.4,
+   "readingTime": "26 Dec 26 ,Sat 10:15PM",
+   "temp": 21.7,
+   "wind": 3.5,
+   "gust": 3.9,
    "dir": "SW",
-   "rh": 48.2
+   "rh": 50.1
   },
   "YANIDAH HEASLIP": {
-   "hfdi": 1.5,
-   "readingTime": "26 Dec 26 ,Sat 10:00PM",
-   "temp": 19.4,
-   "wind": 4.3,
-   "gust": 4.8,
+   "hfdi": 1.6,
+   "readingTime": "26 Dec 26 ,Sat 10:15PM",
+   "temp": 18.7,
+   "wind": 5.2,
+   "gust": 5.4,
    "dir": "S",
-   "rh": 51.4
+   "rh": 52.8
   },
   "YONGALA AG": {
    "hfdi": 2.2,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:04:21.925Z",
+ "updated": "2026-12-27T21:10:15.893Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -87,22 +87,22 @@
    "readingTime": null
   },
   "GLADSTONE LIONS": {
-   "hfdi": 2.7,
-   "readingTime": "28 Dec 26 ,Mon 7:15AM",
-   "temp": 16.6,
-   "wind": 11.6,
-   "gust": 13.4,
+   "hfdi": 2.9,
+   "readingTime": "28 Dec 26 ,Mon 7:30AM",
+   "temp": 17.4,
+   "wind": 12,
+   "gust": 14.9,
    "dir": "N",
-   "rh": 63.7
+   "rh": 62.8
   },
   "LAURA CFS": {
-   "hfdi": 1.4,
-   "readingTime": "28 Dec 26 ,Mon 7:15AM",
-   "temp": 15.3,
-   "wind": 6.8,
-   "gust": 7.4,
+   "hfdi": 1.8,
+   "readingTime": "28 Dec 26 ,Mon 7:30AM",
+   "temp": 17.2,
+   "wind": 7.7,
+   "gust": 8.8,
    "dir": "N",
-   "rh": 71.8
+   "rh": 66
   },
   "MAMBRAY CREEK MUDGE": {
    "hfdi": 0.9,
@@ -114,13 +114,13 @@
    "rh": 82.1
   },
   "MANNANARIE CLARK": {
-   "hfdi": 0.7,
-   "readingTime": "28 Dec 26 ,Mon 7:15AM",
-   "temp": 15.1,
-   "wind": 1.8,
-   "gust": 1.8,
+   "hfdi": 0.4,
+   "readingTime": "28 Dec 26 ,Mon 7:30AM",
+   "temp": 18.5,
+   "wind": 0,
+   "gust": 0,
    "dir": "SW",
-   "rh": 67
+   "rh": 58.9
   },
   "MELROSE NOTTLE": {
    "hfdi": 0.8,
@@ -190,13 +190,13 @@
    "rh": 88.2
   },
   "QUORN KYOOTA": {
-   "hfdi": 2.7,
-   "readingTime": "28 Dec 26 ,Mon 7:15AM",
-   "temp": 18.9,
-   "wind": 9.4,
-   "gust": 11.1,
+   "hfdi": 3.2,
+   "readingTime": "28 Dec 26 ,Mon 7:30AM",
+   "temp": 21.1,
+   "wind": 9.6,
+   "gust": 12.5,
    "dir": "NW",
-   "rh": 53.1
+   "rh": 47.7
   },
   "SA BELALIE NORTH CRAWFORD": {
    "hfdi": 2.6,
@@ -231,21 +231,21 @@
   },
   "WILMINGTON FOULIS": {
    "hfdi": 0.9,
-   "readingTime": "28 Dec 26 ,Mon 7:15AM",
-   "temp": 14.5,
-   "wind": 5,
-   "gust": 5.2,
+   "readingTime": "28 Dec 26 ,Mon 7:30AM",
+   "temp": 17.4,
+   "wind": 3.7,
+   "gust": 5,
    "dir": "SW",
-   "rh": 83.4
+   "rh": 75.5
   },
   "YANIDAH HEASLIP": {
-   "hfdi": 1.7,
-   "readingTime": "28 Dec 26 ,Mon 7:15AM",
-   "temp": 19.4,
-   "wind": 5.2,
-   "gust": 6.8,
+   "hfdi": 1.6,
+   "readingTime": "28 Dec 26 ,Mon 7:30AM",
+   "temp": 20.7,
+   "wind": 4.5,
+   "gust": 7.5,
    "dir": "NW",
-   "rh": 53.5
+   "rh": 49.5
   },
   "YONGALA AG": {
    "hfdi": 0.7,

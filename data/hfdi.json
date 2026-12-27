@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:49:15.526Z",
+ "updated": "2026-12-27T11:52:53.728Z",
  "source": "bushlinx.au public Upper North network",
  "stations": {
   "AMYTON CAREY": {
@@ -38,22 +38,22 @@
    "rh": 38.2
   },
   "BOOLEROO COMMUNITY": {
-   "hfdi": 1.9,
-   "readingTime": "27 Dec 26 ,Sun 10:00PM",
-   "temp": 20.1,
-   "wind": 4.5,
-   "gust": 5.7,
+   "hfdi": 2.1,
+   "readingTime": "27 Dec 26 ,Sun 10:15PM",
+   "temp": 19.8,
+   "wind": 5.4,
+   "gust": 6.2,
    "dir": "S",
-   "rh": 39.1
+   "rh": 41.3
   },
   "BOOLEROO UNFS": {
-   "hfdi": 1.9,
-   "readingTime": "27 Dec 26 ,Sun 10:00PM",
-   "temp": 20.1,
-   "wind": 4.5,
-   "gust": 5.7,
+   "hfdi": 2.1,
+   "readingTime": "27 Dec 26 ,Sun 10:15PM",
+   "temp": 19.8,
+   "wind": 5.4,
+   "gust": 6.2,
    "dir": "S",
-   "rh": 39.1
+   "rh": 41.3
   },
   "CALTOWIE NTH BOTTRALL": {
    "hfdi": 2.1,
@@ -87,22 +87,22 @@
    "readingTime": null
   },
   "GLADSTONE LIONS": {
-   "hfdi": 3,
-   "readingTime": "27 Dec 26 ,Sun 10:00PM",
-   "temp": 21.9,
-   "wind": 9.1,
-   "gust": 10.5,
+   "hfdi": 2.7,
+   "readingTime": "27 Dec 26 ,Sun 10:15PM",
+   "temp": 21.6,
+   "wind": 8.4,
+   "gust": 9.2,
    "dir": "S",
-   "rh": 50.6
+   "rh": 51.5
   },
   "LAURA CFS": {
-   "hfdi": 1.6,
-   "readingTime": "27 Dec 26 ,Sun 10:00PM",
-   "temp": 19.4,
-   "wind": 5.7,
-   "gust": 6.1,
+   "hfdi": 1.2,
+   "readingTime": "27 Dec 26 ,Sun 10:15PM",
+   "temp": 18.9,
+   "wind": 3.7,
+   "gust": 3.8,
    "dir": "SE",
-   "rh": 58.1
+   "rh": 60
   },
   "MAMBRAY CREEK MUDGE": {
    "hfdi": 1.5,
@@ -114,13 +114,13 @@
    "rh": 59.8
   },
   "MANNANARIE CLARK": {
-   "hfdi": 2.4,
-   "readingTime": "27 Dec 26 ,Sun 10:00PM",
-   "temp": 19.2,
-   "wind": 8,
-   "gust": 9.5,
+   "hfdi": 2,
+   "readingTime": "27 Dec 26 ,Sun 10:15PM",
+   "temp": 17.9,
+   "wind": 7.4,
+   "gust": 7.8,
    "dir": "S",
-   "rh": 51.7
+   "rh": 56.4
   },
   "MELROSE NOTTLE": {
    "hfdi": 2.7,
@@ -150,13 +150,13 @@
    "rh": 49.4
   },
   "ORROROO CFS (SHELTERED SITE)": {
-   "hfdi": 5.5,
-   "readingTime": "27 Dec 26 ,Sun 10:00PM",
-   "temp": 23,
-   "wind": 13.2,
-   "gust": 21,
-   "dir": "SW",
-   "rh": 38.8
+   "hfdi": 24,
+   "readingTime": "27 Dec 26 ,Sun 10:15PM",
+   "temp": 22.6,
+   "wind": 0,
+   "gust": null,
+   "dir": null,
+   "rh": null
   },
   "ORROROO EAST NICHOLAS": {
    "hfdi": null,
